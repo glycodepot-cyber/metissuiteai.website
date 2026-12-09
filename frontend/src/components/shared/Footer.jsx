@@ -219,15 +219,9 @@ const Footer = () => {
           {/* Left Column: Brand, Tagline, Telemetry Trigger (5 Cols) */}
           <div className="space-y-4">
             <Link to="/" className="inline-block select-none group">
-              <span className="font-bold text-ivory text-2xl group-hover:text-teal transition-colors">
-                {footerData.brand.nameStart}
-              </span>
-              <span className="font-light text-ivory text-2xl">
-                {footerData.brand.nameMiddle}
-              </span>
-              <span className="font-semibold text-xs text-gold ml-1.5 px-1.5 py-0.5 rounded bg-gold/10 border border-gold/20">
-                {footerData.brand.nameBadge}
-              </span>
+              <div className="img-container h-[50px] w-[200px]">
+                <img src="/assets/logo3.png" alt="MetisSuiteAi" className="icon" />
+              </div>
             </Link>
 
             <p className="text-xs sm:text-sm text-mist/75 leading-relaxed max-w-sm">

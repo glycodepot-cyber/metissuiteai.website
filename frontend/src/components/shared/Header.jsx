@@ -124,12 +124,14 @@ const Header = () => {
         <div className="flex items-center justify-between py-4 md:py-5 wrapper">
           {/* Logo & Desktop Nav */}
           <div className="flex items-center gap-8">
-            <Link to="/" className="logo text-[20px] select-none shrink-0">
-              <span className="font-bold text-ivory">Metis</span>
-              <span className="font-light text-ivory">Suite</span>
-              <span className="font-semibold text-[14.5px] text-gold ml-1">
-                AI
-              </span>
+            <Link to="/">
+              <div className="img-container h-[50px] w-[200px]">
+                <img
+                  src="/assets/logo3.png"
+                  alt="MetisSuiteAi"
+                  className="icon"
+                />
+              </div>
             </Link>
 
             {/* Desktop Navigation Links */}

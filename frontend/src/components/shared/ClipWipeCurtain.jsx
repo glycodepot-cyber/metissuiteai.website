@@ -114,12 +114,9 @@ const ClipWipeCurtain = ({ children }) => {
           }}
           className="relative z-10 flex flex-col items-center gap-3"
         >
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal to-[#14b8a6] text-midnight font-bold text-xl flex items-center justify-center shadow-[0_0_30px_rgba(46,196,182,0.6)]">
-            M
+          <div className="img-container h-[100px] w-[100px]">
+            <img src="/assets/logo1.png" alt="MetisSuiteAi" className="icon" />
           </div>
-          <span className="text-xs font-mono font-semibold tracking-widest text-teal uppercase">
-            MetisSuite AI
-          </span>
         </motion.div>
       </motion.div>
     </motion.div>
