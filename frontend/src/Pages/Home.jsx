@@ -1,5 +1,10 @@
 import React from "react";
-import { BrainCircuit, CheckCircle2, ShieldCheck, ArrowDown } from "lucide-react";
+import {
+  BrainCircuit,
+  CheckCircle2,
+  ShieldCheck,
+  ArrowDown,
+} from "lucide-react";
 import HeroDashboard from "../components/Home/HeroDashboard";
 import OperatingLayer from "../components/Home/OperatingLayer";
 import Ensemble from "../components/Home/Ensemble";
@@ -60,12 +65,9 @@ const Home = () => {
         <h1 className="text-[40px] md:text-[64px] tracking-tight leading-tight mt-5 max-w-[80%] mx-auto">
           One intelligent{" "}
           <span className="text-transparent font-extrabold moving-gradient bg-clip-text ">
-            suite
+            suite. Every part of your business
           </span>
-          .<span className="border-b-5">Every part of your business</span>,{" "}
-          <span className="text-transparent font-extrabold moving-gradient bg-clip-text ">
-            playing in time.
-          </span>
+          , <span className="">playing in time.</span>
         </h1>
         <p className="w-[95%] md:w-[82%] mx-auto mt-6 text-ivory/95 text-[19px] md:text-[23px] font-medium leading-relaxed">
           MetisSuiteAI is{" "}
@@ -120,8 +122,11 @@ const Home = () => {
           <div className="mt-4 rounded-2xl border border-dashed border-gold/40 bg-gold/[0.06] px-5 py-3.5 flex items-center justify-center gap-2.5 text-[15px] md:text-[16px] backdrop-blur-lg">
             <ShieldCheck size={19} className="text-gold shrink-0" />
             <p className="text-mist/90 leading-snug">
-              <strong className="text-gold font-semibold">You stay in charge.</strong>{" "}
-              Nothing important (a message, a quote or a payment) goes out without your approval.
+              <strong className="text-gold font-semibold">
+                You stay in charge.
+              </strong>{" "}
+              Nothing important (a message, a quote or a payment) goes out
+              without your approval.
             </p>
           </div>
 
